@@ -1,0 +1,17 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+    margin: 0;
+    font-family: Segoe UI, sans-serif;
+}
+
+.card {
+    padding: 16px;
+    text-align: center;
+}
+
+#temp {
+    font-size: 48px;
+    font-weight: 600;
+}
